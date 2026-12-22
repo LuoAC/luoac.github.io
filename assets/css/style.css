@@ -420,6 +420,7 @@ ol {
 
 .project-media {
   grid-area: media;
+  align-self: center;
   border-radius: var(--radius-sm);
   overflow: hidden;
   background: var(--surface-tint);
